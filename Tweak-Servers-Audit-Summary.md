@@ -19,11 +19,11 @@
 5.1G    blindbit-oracle/data/tweak-index-dust
 4.3G    blindbit-oracle/data/tweaks
 5.2G    blindbit-oracle/data/utxos 
-
-## Blindbit v2 ~3 hours 20 minutes 
-blindbit-static sync from 709000 to 912904 
-54G     pebbledb/db/*
-
-## Frigate (blocks 800000-910952) ~56 hours (~1,976 blocks/hour)
-11G db/frigate.duckdb
 ```
+
+## Blindbit v2 (sync blocks 709000 to 912904) ~3 hours 20 minutes 
+`54G     pebbledb/db/*`
+
+## Frigate (blocks 800000-910952) ~56 hours 
+`11G db/frigate.duckdb`
+_~1,976 blocks/hour_
