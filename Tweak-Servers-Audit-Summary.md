@@ -22,7 +22,7 @@
 
 ## Blindbit v2 ~3 hours 20 minutes 
 blindbit-static sync from 709000 to 912904 
-54 GB
+54G     pebbledb/db/*
 
 ## Frigate (blocks 800000-910952) ~56 hours (~1,976 blocks/hour)
 11G db/frigate.duckdb
